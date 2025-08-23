@@ -185,7 +185,7 @@ export default function HomePage() {
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Link href="/register">
                   <Button size="lg" className="glow-effect text-lg px-8 py-4">
-                    REGISTRATION NOW
+                    REGISTER NOW
                   </Button>
                 </Link>
               </motion.div>
