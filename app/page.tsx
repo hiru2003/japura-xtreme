@@ -128,14 +128,14 @@ export default function HomePage() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 300 }}
           >
-            Japura Xtreme 2.0
+            J'pura Xtreme 2.0
           </motion.div>
           <div className="flex gap-6 items-center">
             <Link href="/events" className="text-foreground hover:text-accent transition-colors">
-              Events
+              {/*Events*/}
             </Link>
             <Link href="/leaderboard" className="text-foreground hover:text-accent transition-colors">
-              Leaderboard
+              {/*Leaderboard*/}
             </Link>
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <Link href="/register">
@@ -185,7 +185,7 @@ export default function HomePage() {
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Link href="/register">
                   <Button size="lg" className="glow-effect text-lg px-8 py-4">
-                    Join the Hunt
+                    REGISTRATION NOW
                   </Button>
                 </Link>
               </motion.div>
@@ -196,7 +196,7 @@ export default function HomePage() {
                     size="lg"
                     className="text-lg px-8 py-4 border-accent text-accent hover:bg-accent hover:text-background bg-transparent"
                   >
-                    View Events
+                    VIEW EVENTS
                   </Button>
                 </Link>
               </motion.div>
