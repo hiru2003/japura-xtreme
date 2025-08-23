@@ -154,7 +154,7 @@ export default function HomePage() {
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 1, ease: "easeOut" }}
             >
-              JAPURA
+              J'PURA
              <br/>
               <motion.span
                 className="text-accent"
