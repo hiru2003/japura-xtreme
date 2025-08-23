@@ -21,7 +21,7 @@ export default function RegisterPage() {
           transition={{ duration: 0.8 }}
         >
           <Link href="/" className="text-2xl font-bold text-accent hover:scale-105 transition-transform">
-            Japura Xtreme 2.0
+            J'pura Xtreme 2.0
           </Link>
           <div className="flex gap-6 items-center">
             <Link href="/" className="text-foreground hover:text-accent transition-colors">

@@ -12,6 +12,78 @@ import { Card } from "@/components/ui/card"
 import { motion } from "framer-motion"
 import Link from "next/link"
 import { useEffect, useState } from "react"
+import { TimelineEvent } from "@/components/timeline-event"
+
+const timeline = [
+  {
+    title: "Registration & Welcome",
+    time: "8:00 AM",
+    date: "March 15",
+    description:
+      "Check-in, team formation, and opening ceremony. Get your Batman-themed swag and meet fellow participants.",
+    location: "Main Auditorium",
+    type: "ceremony" as const,
+  },
+  {
+    title: "Hackathon Kickoff",
+    time: "9:00 AM",
+    date: "March 15",
+    description:
+      "Official start of the 48-hour coding marathon. Problem statements revealed and teams begin their journey.",
+    location: "All Venues",
+    type: "ceremony" as const,
+  },
+  {
+    title: "Tech Workshops",
+    time: "11:00 AM",
+    date: "March 15",
+    description:
+      "Learn cutting-edge technologies from industry experts. Sessions on React, AI/ML, Mobile Dev, and Cybersecurity.",
+    location: "Workshop Rooms",
+    type: "workshop" as const,
+  },
+  {
+    title: "Lunch Break",
+    time: "1:00 PM",
+    date: "March 15",
+    description: "Fuel up with delicious food and network with other participants. Sponsored by Wayne Enterprises.",
+    location: "Cafeteria",
+    type: "break" as const,
+  },
+  {
+    title: "Mentor Sessions",
+    time: "3:00 PM",
+    date: "March 15",
+    description:
+      "One-on-one guidance from industry mentors. Get expert advice on your project direction and implementation.",
+    location: "Mentor Booths",
+    type: "workshop" as const,
+  },
+  {
+    title: "Midnight Coding",
+    time: "12:00 AM",
+    date: "March 16",
+    description: "The night shift begins. Coffee, energy drinks, and pure determination fuel the coding warriors.",
+    location: "All Venues",
+    type: "competition" as const,
+  },
+  {
+    title: "Final Presentations",
+    time: "2:00 PM",
+    date: "March 16",
+    description: "Teams present their solutions to judges. Show off your hard work and innovative ideas.",
+    location: "Main Auditorium",
+    type: "competition" as const,
+  },
+  {
+    title: "Awards Ceremony",
+    time: "5:00 PM",
+    date: "March 16",
+    description: "Winners announced and prizes awarded. Celebrate the achievements of all participants.",
+    location: "Main Auditorium",
+    type: "ceremony" as const,
+  },
+]
 
 export default function HomePage() {
   const [isReducedMotion, setIsReducedMotion] = useState(false)
@@ -83,7 +155,7 @@ export default function HomePage() {
               transition={{ duration: 1, ease: "easeOut" }}
             >
               JAPURA
-              <br />
+             <br/>
               <motion.span
                 className="text-accent"
                 initial={{ x: -100, opacity: 0 }}
@@ -131,7 +203,7 @@ export default function HomePage() {
             </motion.div>
           </div>
         </section>
-
+        
         {/* Quick Info Cards */}
         <section className="relative z-10 px-6 pb-20">
           <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
@@ -197,6 +269,26 @@ export default function HomePage() {
                 </p>
               </Card>
             </motion.div>
+          </div>
+        </section>
+
+        {/* Timeline Section */}
+        <section className="relative z-10 px-6 pb-20">
+          <div className="max-w-4xl mx-auto">
+            <motion.h2
+              className="text-4xl font-bold text-center mb-12 text-glow"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+            >
+              Event Timeline
+            </motion.h2>
+            <div className="relative">
+              {timeline.map((event, index) => (
+                <TimelineEvent key={index} {...event} index={index} />
+              ))}
+            </div>
           </div>
         </section>
 

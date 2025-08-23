@@ -4,9 +4,9 @@ import { GeistMono } from 'geist/font/mono'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
+  title: 'J\'pura Xtreme 2.0',
+  description: 'The ultimate hackathon experience where innovation meets darkness. Join the digital revolution in Gotham\'s greatest coding challenge.',
+  generator: 'Next.js',
 }
 
 export default function RootLayout({

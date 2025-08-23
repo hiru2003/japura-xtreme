@@ -169,23 +169,23 @@ export function RegistrationForm() {
       <CardHeader>
         <CardTitle className="text-2xl font-bold text-accent">Team Registration</CardTitle>
         <CardDescription>
-          Register your team for the Japura Xtreme Challenge
+          Register your team for the J'pura Xtreme Challenge
         </CardDescription>
       </CardHeader>
       <CardContent>
         <form onSubmit={handleSubmit} className="space-y-6">
           <div className="space-y-4">
             <div>
-              <Label htmlFor="teamName">Team Name *</Label>
-              <Input
-                id="teamName"
+            <Label htmlFor="teamName">Team Name *</Label>
+            <Input
+              id="teamName"
                 type="text"
-                value={formData.teamName}
-                onChange={(e) => setFormData({ ...formData, teamName: e.target.value })}
-                placeholder="Enter your team name"
-                required
-              />
-            </div>
+              value={formData.teamName}
+              onChange={(e) => setFormData({ ...formData, teamName: e.target.value })}
+              placeholder="Enter your team name"
+              required
+            />
+          </div>
 
             <div>
               <Label htmlFor="numberOfMembers">Number of Team Members *</Label>
@@ -195,42 +195,42 @@ export function RegistrationForm() {
               >
                 <SelectTrigger>
                   <SelectValue placeholder="Select number of members" />
-                </SelectTrigger>
-                <SelectContent>
+            </SelectTrigger>
+            <SelectContent>
                   {[1, 2, 3, 4, 5, 6].map((num) => (
                     <SelectItem key={num} value={num.toString()}>
                       {num} {num === 1 ? 'Member' : 'Members'}
                     </SelectItem>
                   ))}
-                </SelectContent>
-              </Select>
-            </div>
-          </div>
+            </SelectContent>
+          </Select>
+        </div>
+        </div>
 
-          <div className="space-y-4">
+        <div className="space-y-4">
             <h3 className="text-lg font-semibold">Team Members</h3>
-            {formData.members.map((member, index) => (
+          {formData.members.map((member, index) => (
               <div key={index} className="p-4 border rounded-lg space-y-3">
                 <h4 className="font-medium">Member {index + 1}</h4>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
                   <div>
                     <Label htmlFor={`name-${index}`}>Name *</Label>
-                    <Input
+                <Input
                       id={`name-${index}`}
                       type="text"
-                      value={member.name}
-                      onChange={(e) => updateMember(index, "name", e.target.value)}
+                  value={member.name}
+                  onChange={(e) => updateMember(index, "name", e.target.value)}
                       placeholder="Full name"
-                      required
-                    />
-                  </div>
+                  required
+                />
+              </div>
                   <div>
                     <Label htmlFor={`email-${index}`}>Email *</Label>
-                    <Input
+                <Input
                       id={`email-${index}`}
-                      type="email"
-                      value={member.email}
-                      onChange={(e) => updateMember(index, "email", e.target.value)}
+                  type="email"
+                  value={member.email}
+                  onChange={(e) => updateMember(index, "email", e.target.value)}
                       placeholder="email@example.com"
                       required
                     />
@@ -243,9 +243,9 @@ export function RegistrationForm() {
                       value={member.phone}
                       onChange={(e) => updateMember(index, "phone", e.target.value)}
                       placeholder="Phone number"
-                      required
-                    />
-                  </div>
+                  required
+                />
+              </div>
                 </div>
               </div>
             ))}
@@ -254,13 +254,13 @@ export function RegistrationForm() {
           {error && (
             <div className="p-3 bg-destructive/10 border border-destructive rounded-lg">
               <p className="text-destructive text-sm">{error}</p>
-            </div>
+          </div>
           )}
 
           {success && (
             <div className="p-3 bg-green-100 border border-green-400 rounded-lg">
               <p className="text-green-800 text-sm">{success}</p>
-            </div>
+        </div>
           )}
 
           <Button
@@ -269,7 +269,7 @@ export function RegistrationForm() {
             disabled={isLoading}
           >
             {isLoading ? "Submitting Registration..." : "Register Team"}
-          </Button>
+        </Button>
         </form>
       </CardContent>
     </Card>
