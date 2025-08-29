@@ -67,7 +67,7 @@ export default function EventsPage() {
               Home
             </Link>
             <Link href="/leaderboard" className="text-foreground hover:text-accent transition-colors">
-              Leaderboard
+              
             </Link>
             <Link href="/register">
               <Button className="glow-effect">Register Now</Button>

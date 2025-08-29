@@ -31,7 +31,7 @@ export default function RegisterPage() {
               Events
             </Link>
             <Link href="/leaderboard" className="text-foreground hover:text-accent transition-colors">
-              Leaderboard
+              
             </Link>
           </div>
         </motion.nav>
