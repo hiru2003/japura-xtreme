@@ -165,7 +165,7 @@ export function Footer() {
           transition={{ delay: 0.5, duration: 0.8 }}
         >
           <p className="text-sm text-muted-foreground">
-            © 2025 J'pura Xtreme 2.0. Powered by University of Sri Jayewardenepura
+            © 2025 J'pura Xtreme 2.0. IEEE Student Branch of University of Sri Jayewardenepura
           </p>
           <div className="flex gap-6 text-sm">
             <Link href="#" className="text-muted-foreground hover:text-accent transition-colors">
