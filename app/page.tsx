@@ -16,73 +16,43 @@ import { TimelineEvent } from "@/components/timeline-event"
 
 const timeline = [
   {
-    title: "Registration & Welcome",
+    title: "Registration Opening",
     time: "8:00 AM",
-    date: "March 15",
+    date: "September 01",
     description:
       "Check-in, team formation, and opening ceremony. Get your Batman-themed swag and meet fellow participants.",
     location: "Main Auditorium",
     type: "ceremony" as const,
   },
   {
-    title: "Hackathon Kickoff",
+    title: "Awareness Session",
     time: "9:00 AM",
-    date: "March 15",
+    date: "September 10",
     description:
       "Official start of the 48-hour coding marathon. Problem statements revealed and teams begin their journey.",
     location: "All Venues",
     type: "ceremony" as const,
   },
   {
-    title: "Tech Workshops",
+    title: "Registration Closing",
     time: "11:00 AM",
-    date: "March 15",
+    date: "September 23",
     description:
       "Learn cutting-edge technologies from industry experts. Sessions on React, AI/ML, Mobile Dev, and Cybersecurity.",
     location: "Workshop Rooms",
     type: "workshop" as const,
   },
   {
-    title: "Lunch Break",
+    title: "Hackathon Day",
     time: "1:00 PM",
-    date: "March 15",
+    date: "September 24",
     description: "Fuel up with delicious food and network with other participants. Sponsored by Wayne Enterprises.",
     location: "Cafeteria",
     type: "break" as const,
   },
-  {
-    title: "Mentor Sessions",
-    time: "3:00 PM",
-    date: "March 15",
-    description:
-      "One-on-one guidance from industry mentors. Get expert advice on your project direction and implementation.",
-    location: "Mentor Booths",
-    type: "workshop" as const,
-  },
-  {
-    title: "Midnight Coding",
-    time: "12:00 AM",
-    date: "March 16",
-    description: "The night shift begins. Coffee, energy drinks, and pure determination fuel the coding warriors.",
-    location: "All Venues",
-    type: "competition" as const,
-  },
-  {
-    title: "Final Presentations",
-    time: "2:00 PM",
-    date: "March 16",
-    description: "Teams present their solutions to judges. Show off your hard work and innovative ideas.",
-    location: "Main Auditorium",
-    type: "competition" as const,
-  },
-  {
-    title: "Awards Ceremony",
-    time: "5:00 PM",
-    date: "March 16",
-    description: "Winners announced and prizes awarded. Celebrate the achievements of all participants.",
-    location: "Main Auditorium",
-    type: "ceremony" as const,
-  },
+  
+ 
+  
 ]
 
 export default function HomePage() {
@@ -204,71 +174,118 @@ export default function HomePage() {
           </div>
         </section>
         
-        {/* Quick Info Cards */}
+        {/* About Section */}
         <section className="relative z-10 px-6 pb-20">
-          <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
-            <motion.div
-              initial={{ y: 100, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 2, duration: 0.8 }}
-              whileHover={{ y: -10, transition: { duration: 0.3 } }}
+          <div className="max-w-5xl mx-auto">
+            <motion.h2
+              className="text-4xl font-bold text-center mb-12 text-glow"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
             >
-              <Card className="p-6 bg-card/80 backdrop-blur-sm border-accent/20 hover:border-accent/50 transition-all duration-300">
-                <motion.div
-                  className="text-accent text-3xl mb-4"
-                  animate={isReducedMotion ? {} : { rotate: [0, 10, -10, 0] }}
-                  transition={{ duration: 2, repeat: isReducedMotion ? 0 : Number.POSITIVE_INFINITY, repeatDelay: 3 }}
-                >
-                  ⏰
-                </motion.div>
-                <h3 className="text-xl font-bold mb-2">48 Hours</h3>
-                <p className="text-muted-foreground">
-                  Two days of intense coding, innovation, and collaboration in the digital shadows of Gotham.
-                </p>
-              </Card>
-            </motion.div>
+              About J'pura Xtreme 2.0
+            </motion.h2>
 
-            <motion.div
-              initial={{ y: 100, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 2.3, duration: 0.8 }}
-              whileHover={{ y: -10, transition: { duration: 0.3 } }}
-            >
-              <Card className="p-6 bg-card/80 backdrop-blur-sm border-accent/20 hover:border-accent/50 transition-all duration-300">
-                <motion.div
-                  className="text-accent text-3xl mb-4"
-                  animate={isReducedMotion ? {} : { scale: [1, 1.2, 1] }}
-                  transition={{ duration: 2, repeat: isReducedMotion ? 0 : Number.POSITIVE_INFINITY, repeatDelay: 2 }}
-                >
-                  ⚡
-                </motion.div>
-                <h3 className="text-xl font-bold mb-2">Multiple Tracks</h3>
-                <p className="text-muted-foreground">
-                  Web Development, Mobile Apps, AI/ML, and Cybersecurity challenges await the brave.
-                </p>
-              </Card>
-            </motion.div>
+            <div className="grid md:grid-cols-2 gap-6">
+              <motion.div
+                className="md:col-span-2"
+                initial={{ y: 40, opacity: 0 }}
+                whileInView={{ y: 0, opacity: 1 }}
+                transition={{ duration: 0.6 }}
+                viewport={{ once: true }}
+              >
+                <Card className="p-6 bg-card/80 backdrop-blur-sm border-accent/30 hover:border-accent/60 transition-all">
+                  <div className="flex items-start gap-4">
+                    <span className="text-3xl">🏁</span>
+                    <p className="text-muted-foreground leading-relaxed">
+                      J’pura Xtreme 2.0 is an island-wide, inter-university coding hackathon organized by the IEEE Student Branch – USJ.
+                    </p>
+                  </div>
+                </Card>
+              </motion.div>
 
-            <motion.div
-              initial={{ y: 100, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 2.6, duration: 0.8 }}
-              whileHover={{ y: -10, transition: { duration: 0.3 } }}
-            >
-              <Card className="p-6 bg-card/80 backdrop-blur-sm border-accent/20 hover:border-accent/50 transition-all duration-300">
+              {[
+                { icon: "🕗", text: "An 8-hour coding marathon designed to test participants’ logical thinking, problem-solving, and coding skills." },
+                { icon: "🌐", text: "Acts as a preparatory platform for the IEEEXtreme Global Hackathon, inspiring students to compete at an international level." },
+                { icon: "💻", text: "Fully Online Format – inclusive participation from universities across Sri Lanka." },
+                { icon: "🤝", text: "Encourages teamwork, innovation, and collaboration among undergraduates." },
+              ].map((item, index) => (
                 <motion.div
-                  className="text-accent text-3xl mb-4"
-                  animate={isReducedMotion ? {} : { y: [0, -5, 0] }}
-                  transition={{ duration: 1.5, repeat: isReducedMotion ? 0 : Number.POSITIVE_INFINITY }}
+                  key={index}
+                  initial={{ y: 40, opacity: 0 }}
+                  whileInView={{ y: 0, opacity: 1 }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  viewport={{ once: true }}
                 >
-                  🏆
+                  <Card className="p-6 h-full bg-card/80 backdrop-blur-sm border-accent/20 hover:border-accent/60 transition-all">
+                    <div className="flex items-start gap-4">
+                      <span className="text-3xl">{item.icon}</span>
+                      <p className="text-muted-foreground leading-relaxed">{item.text}</p>
+                    </div>
+                  </Card>
                 </motion.div>
-                <h3 className="text-xl font-bold mb-2">Epic Prizes</h3>
-                <p className="text-muted-foreground">
-                  Win cutting-edge tech, mentorship opportunities, and eternal glory in the halls of Wayne Enterprises.
-                </p>
-              </Card>
-            </motion.div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Hackathon Guidelines (using timeline design) */}
+        <section className="relative z-10 px-6 pb-20">
+          <div className="max-w-4xl mx-auto">
+            <motion.h2
+              className="text-4xl font-bold text-center mb-12 text-glow"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+            >
+              Hackathon Guidelines
+            </motion.h2>
+
+            {(() => {
+              const guidelines = [
+                { title: "Who Can Participate", description: "Open to all undergraduates across Sri Lankan universities" },
+                { title: "Team Size", description: "Teams of 3 members each" },
+                { title: "Location", description: "Fully Online Format " },
+                { title: "Registration", description: "All teams are need to be register before the closing date and need to be your official team name as same as your HackerRank account" },
+               
+              ]
+
+              return (
+                <div className="relative">
+                  {guidelines.map((item, index) => (
+                    <motion.div
+                      key={index}
+                      className="flex items-center gap-6 mb-8"
+                      initial={{ x: index % 2 === 0 ? -100 : 100, opacity: 0 }}
+                      whileInView={{ x: 0, opacity: 1 }}
+                      transition={{ duration: 0.6, delay: index * 0.05 }}
+                      viewport={{ once: true }}
+                    >
+                      <div className="flex flex-col items-center">
+                        <motion.div className="w-4 h-4 rounded-full bg-accent shadow-lg shadow-accent/50" whileHover={{ scale: 1.5 }} transition={{ type: "spring", stiffness: 300 }} />
+                        {index < guidelines.length - 1 && (
+                          <div className="w-0.5 h-16 bg-gradient-to-b from-accent to-accent/20 mt-2" />
+                        )}
+                      </div>
+
+                      <motion.div className="flex-1" whileHover={{ scale: 1.02 }} transition={{ type: "spring", stiffness: 300 }}>
+                        <Card className="p-6 bg-card/80 backdrop-blur-sm border-accent/50 hover:border-accent transition-all duration-300">
+                          <div className="flex items-start justify-between mb-3">
+                            <div className="flex items-center gap-3">
+                              <span className="text-2xl">✅</span>
+                              <h3 className="text-xl font-bold text-foreground">{item.title}</h3>
+                            </div>
+                          </div>
+                          <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+                        </Card>
+                      </motion.div>
+                    </motion.div>
+                  ))}
+                </div>
+              )
+            })()}
           </div>
         </section>
 

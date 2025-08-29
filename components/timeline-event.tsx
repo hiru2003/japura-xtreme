@@ -73,11 +73,11 @@ export function TimelineEvent({ title, time, date, description, location, type, 
               <div>
                 <h3 className="text-xl font-bold text-foreground">{title}</h3>
                 <p className="text-accent font-semibold">
-                  {date} • {time}
+                  {date}  {/*{date}.{time}*/}
                 </p>
               </div>
             </div>
-            <div className="text-sm text-muted-foreground bg-muted/20 px-3 py-1 rounded-full">{location}</div>
+            <div className="text-sm text-muted-foreground bg-muted/20 px-3 py-1 rounded-full"></div> {/*location*/}
           </div>
           <p className="text-muted-foreground leading-relaxed">{description}</p>
         </Card>
