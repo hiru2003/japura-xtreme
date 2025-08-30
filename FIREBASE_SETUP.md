@@ -119,6 +119,15 @@ const firebaseConfig = {
   - emailVerified: boolean
 ```
 
+## Firebase local development setup
+
+# Installing firebase cli
+[Official documentation](https://firebase.google.com/docs/emulator-suite)
+[Install firebase cli (Windows)](https://firebase.tools/bin/win/instant/latest)
+[Install firebase cli (Linux)](https://firebase.tools/bin/linux/latest)
+
+
+
 ## 🔧 Testing the Setup
 
 1. **Start the development server:**
