@@ -307,7 +307,7 @@ export default function HomePage() {
         </section>
 
         {/* Timeline Section */}
-        <section className="relative z-10 px-6 pb-20">
+        <section className="relative z-10 px-6 pb-12">
           <div className="max-w-4xl mx-auto">
             <motion.h2
               className="text-4xl font-bold text-center mb-12 text-glow"
@@ -326,40 +326,9 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Events Preview Section */}
-        <motion.section
-          className="relative z-10 py-20 px-6"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          transition={{ duration: 1 }}
-          viewport={{ once: true }}
-        >
-          {/*<div className="max-w-6xl mx-auto text-center">
-            <motion.h2
-              className="text-4xl md:text-6xl font-bold mb-6 text-glow"
-              initial={{ y: 50, opacity: 0 }}
-              whileInView={{ y: 0, opacity: 1 }}
-              transition={{ duration: 0.8 }}
-            >
-              Choose Your Path
-            </motion.h2>
-            <p className="text-xl mb-12 text-muted-foreground max-w-3xl mx-auto">
-              Four epic challenges await. Web Development, AI/ML Innovation, Mobile Apps, and Cybersecurity. Which will
-              you conquer?
-            </p>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Link href="/events">
-                <Button size="lg" className="glow-effect text-xl px-12 py-6">
-                  View All Events
-                </Button>
-              </Link>
-            </motion.div>
-          </div> */}
-        </motion.section>
-
         {/* Call to Action Section */}
         <motion.section
-          className="relative z-10 py-20 px-6"
+          className="relative z-10 py-16 px-6"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 3, duration: 1 }}
@@ -378,7 +347,7 @@ export default function HomePage() {
             <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
               <Link href="/#">
                 <Button size="lg" className="glow-effect text-xl px-12 py-6">
-                  Registartion Soon!
+                  Registration Soon!
                 </Button>
               </Link>
             </motion.div>
