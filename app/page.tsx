@@ -108,8 +108,8 @@ export default function HomePage() {
               {/*Leaderboard*/}
             </Link>
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Link href="/register">
-                <Button className="glow-effect">Register Now</Button>
+              <Link href="/#">
+                <Button className="glow-effect">Registration Coming Soon</Button>
               </Link>
             </motion.div>
           </div>
@@ -153,9 +153,9 @@ export default function HomePage() {
               transition={{ delay: 1.5, duration: 0.8 }}
             >
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                <Link href="/register">
+                <Link href="/#">
                   <Button size="lg" className="glow-effect text-lg px-8 py-4">
-                    REGISTER NOW
+                    REGISTRATION COMMING SOON
                   </Button>
                 </Link>
               </motion.div>
