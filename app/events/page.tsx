@@ -14,7 +14,7 @@ const timeline = [
     time: "8:00 AM",
     date: "September 01",
     description:
-      "Check-in, team formation, and opening ceremony. Get your Batman-themed swag and meet fellow participants.",
+      "Participants can sign up and form their teams as registration opens for all eligible students ready to embark on this exciting coding journey.",
     location: "Main Auditorium",
     type: "ceremony" as const,
   },
@@ -23,7 +23,7 @@ const timeline = [
     time: "9:00 AM",
     date: "September 10",
     description:
-      "Official start of the 48-hour coding marathon. Problem statements revealed and teams begin their journey.",
+      "A dedicated session to guide participants through the hackathon process, rules, and expectations—ensuring everyone is prepared and inspired.",
     location: "All Venues",
     type: "ceremony" as const,
   },
@@ -32,7 +32,7 @@ const timeline = [
     time: "11:00 AM",
     date: "September 23",
     description:
-      "Learn cutting-edge technologies from industry experts. Sessions on React, AI/ML, Mobile Dev, and Cybersecurity.",
+      "Once the deadline is reached, registration is officially closed. Teams are finalized, and the stage is set.",
     location: "Workshop Rooms",
     type: "workshop" as const,
   },
@@ -40,7 +40,7 @@ const timeline = [
     title: "Hakathon Day",
     time: "1:00 PM",
     date: "September 24",
-    description: "Fuel up with delicious food and network with other participants. Sponsored by Wayne Enterprises.",
+    description: "An 8-hour coding marathon designed to test participants’ logical thinking, problem-solving, and coding skills.",
     location: "Cafeteria",
     type: "break" as const,
   },

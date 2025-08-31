@@ -74,13 +74,13 @@ export default function RegisterPage() {
           transition={{ delay: 1, duration: 0.8 }}
         >
           <p className="text-muted-foreground mb-4">
-            Need help? Contact us at{" "}
+            {/*Need help? Contact us at{" "}*/}
             <a href="mailto:support@japuraxtreme.com" className="text-accent hover:underline">
-              support@japuraxtreme.com
+              {/*support@japuraxtreme.com*/}
             </a>
           </p>
           <p className="text-sm text-muted-foreground">
-            By registering, you agree to our terms and conditions. All team members must be current students.
+            By registering, you agree to our terms and conditions. All team members must be current undergraduate students.
           </p>
         </motion.section>
 

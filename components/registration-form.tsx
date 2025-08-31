@@ -34,6 +34,14 @@ const universities = [
   "University of Peradeniya",
   "University of Moratuwa",
   "University of Kelaniya",
+  "SLIIT",
+  "IIT",
+  "KDU",
+  "NIBM",
+  "NSBM",
+  "Horizon Campus",
+  "SLTC",
+  "CINEC",
   "University of Jaffna",
   "University of Ruhuna",
   "University of Eastern",
@@ -330,21 +338,15 @@ export function RegistrationForm() {
                     <Label htmlFor="faculty" className="text-sm font-medium">
                       Faculty *
                     </Label>
-                                         <Select
-                       value={formData.facultyName}
-                       onValueChange={(value) => setFormData({ ...formData, facultyName: value })}
-                     >
-                       <SelectTrigger className="h-12 text-base border border-border focus:border-accent">
-                         <SelectValue placeholder="Select your faculty" />
-                       </SelectTrigger>
-                      <SelectContent>
-                        {faculties.map((faculty) => (
-                          <SelectItem key={faculty} value={faculty}>
-                            {faculty}
-                          </SelectItem>
-                        ))}
-                      </SelectContent>
-                    </Select>
+                    <Input
+                      id="faculty"
+                      type="text"
+                      value={formData.facultyName}
+                      onChange={(e) => setFormData({ ...formData, facultyName: e.target.value })}
+                      placeholder="Enter your faculty name"
+                      className="h-12 text-base border border-border focus:border-accent"
+                      required
+                    />
                   </div>
                 </div>
               </motion.div>
