@@ -7,25 +7,25 @@ export function LeaderboardStats() {
   const stats = [
     {
       label: "Total Teams",
-      value: "42",
+      value: "200+",
       icon: "👥",
       color: "text-blue-400",
     },
     {
       label: "Active Submissions",
-      value: "28",
+      value: "00",
       icon: "⚡",
       color: "text-green-400",
     },
     {
       label: "Completed Projects",
-      value: "14",
+      value: "00",
       icon: "✅",
       color: "text-accent",
     },
     {
       label: "Hours Remaining",
-      value: "18",
+      value: "24",
       icon: "⏰",
       color: "text-red-400",
     },
