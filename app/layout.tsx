@@ -7,6 +7,11 @@ export const metadata: Metadata = {
   title: 'J\'pura Xtreme 2.0',
   description: 'The ultimate hackathon experience where innovation meets darkness. Join the digital revolution in Gotham\'s greatest coding challenge.',
   generator: 'Next.js',
+  icons: {
+    icon: '/Event Logo.jpg',
+    shortcut: '/Event Logo.jpg',
+    apple: '/Event Logo.jpg',
+  },
 }
 
 export default function RootLayout({
