@@ -82,42 +82,54 @@ export default function HomePage() {
         <BatmanParticles />
         <BatmanElements />
         <BatmanShapes />
-        <GothamSkyline />
         <BatSignal />
-        <FloatingBats />
+        
 
-        {/* Navigation */}
-        <motion.nav
-          className="relative z-10 flex justify-between items-center p-6"
-          initial={{ y: -100, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
+        {/* Hero Section with Navbar Background */}
+        <section 
+          className="relative z-10 min-h-screen"
+          style={{
+            backgroundImage: 'url("/batman city.png")',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat',
+          }}
         >
-          <motion.div
-            className="text-2xl font-bold text-accent"
-            whileHover={{ scale: 1.05 }}
-            transition={{ type: "spring", stiffness: 300 }}
+          {/* Overlay for better text readability */}
+          <div className="absolute inset-0 bg-black/10 backdrop-blur-[0.5px]"></div>
+          
+          {/* Navigation */}
+          <motion.nav
+            className="relative z-20 flex justify-between items-center p-6"
+            initial={{ y: -100, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            J'pura Xtreme 2.0
-          </motion.div>
-          <div className="flex gap-6 items-center">
-            <Link href="/events" className="text-foreground hover:text-accent transition-colors">
-              {/*Events*/}
-            </Link>
-            <Link href="/leaderboard" className="text-foreground hover:text-accent transition-colors">
-              {/*Leaderboard*/}
-            </Link>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Link href="/#">
-                <Button className="glow-effect">Registration Coming Soon</Button>
-              </Link>
+            <motion.div
+              className="text-2xl font-bold text-accent"
+              whileHover={{ scale: 1.05 }}
+              transition={{ type: "spring", stiffness: 300 }}
+            >
+              J'pura Xtreme 2.0
             </motion.div>
-          </div>
-        </motion.nav>
+            <div className="flex gap-6 items-center">
+              <Link href="/events" className="text-foreground hover:text-accent transition-colors">
+                {/*Events*/}
+              </Link>
+              <Link href="/leaderboard" className="text-foreground hover:text-accent transition-colors">
+                {/*Leaderboard*/}
+              </Link>
+              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+                <Link href="/#">
+                  <Button className="glow-effect">Registration Coming Soon</Button>
+                </Link>
+              </motion.div>
+            </div>
+          </motion.nav>
 
-        {/* Hero Section */}
-        <section className="relative z-10 flex flex-col items-center justify-center min-h-[80vh] text-center px-6">
-          <div className="max-w-4xl mx-auto">
+          {/* Hero Content */}
+          <div className="relative z-20 flex flex-col items-center justify-center min-h-[80vh] text-center px-6">
+            <div className="max-w-4xl mx-auto">
             <motion.h1
               className="text-6xl md:text-8xl font-bold mb-6 text-glow"
               initial={{ scale: 0.5, opacity: 0 }}
@@ -172,10 +184,11 @@ export default function HomePage() {
               </motion.div>
             </motion.div>
           </div>
+          </div>
         </section>
         
         {/* About Section */}
-        <section className="relative z-10 px-6 pb-20">
+        <section className="relative z-10 px-6 pb-20 pt-32">
           <div className="max-w-5xl mx-auto">
             <motion.h2
               className="text-4xl font-bold text-center mb-12 text-glow"
@@ -359,9 +372,9 @@ export default function HomePage() {
               Will you answer? Join the ranks of digital vigilantes and code your way to victory.
             </p>
             <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
-              <Link href="/register">
+              <Link href="/#">
                 <Button size="lg" className="glow-effect text-xl px-12 py-6">
-                  Begin Your Journey
+                  Registartion Soon!
                 </Button>
               </Link>
             </motion.div>
@@ -372,4 +385,4 @@ export default function HomePage() {
       </div>
     </PageTransition>
   )
-}
+} 
