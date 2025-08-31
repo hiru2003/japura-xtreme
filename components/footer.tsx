@@ -126,8 +126,8 @@ export function Footer() {
           <div className="space-y-4">
             <h4 className="text-lg font-semibold text-foreground">Connect</h4>
             <div className="space-y-2 text-muted-foreground">
-              <p>support@japuraxtreme.com</p>
-              <p>+94 XX XXX XXXX</p>
+              {/*<p>support@japuraxtreme.com</p>
+              <p>+94 XX XXX XXXX</p>*/}
             </div>
 
             {/* Social Icons */}
