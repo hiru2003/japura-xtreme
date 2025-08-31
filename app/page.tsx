@@ -97,13 +97,13 @@ export default function HomePage() {
           {/* Overlay for better text readability */}
           <div className="absolute inset-0 bg-black/10 backdrop-blur-[0.5px]"></div>
           
-          {/* Navigation */}
-          <motion.nav
-            className="relative z-20 flex justify-between items-center p-6"
-            initial={{ y: -100, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-          >
+                     {/* Navigation */}
+           <motion.nav
+             className="relative z-20 flex justify-between items-center px-6 py-3"
+             initial={{ y: -100, opacity: 0 }}
+             animate={{ y: 0, opacity: 1 }}
+             transition={{ duration: 0.8, ease: "easeOut" }}
+           >
             <motion.div
               className="flex items-center"
               whileHover={{ scale: 1.05 }}
@@ -112,8 +112,8 @@ export default function HomePage() {
               <img 
                 src="/j'Xtreme2.0Flyers.png" 
                 alt="J'pura Xtreme 2.0 Logo" 
-                className="h-32 w-auto object-contain"
-                style={{ maxHeight: '128px' }}
+                className="h-40 w-auto object-contain"
+                style={{ maxHeight: '160px' }}
               />
             </motion.div>
             <div className="flex gap-6 items-center">

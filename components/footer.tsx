@@ -55,13 +55,18 @@ export function Footer() {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Logo and Description */}
           <div className="space-y-4">
-            <motion.h3
-              className="text-2xl font-bold text-accent"
+            <motion.div
+              className="flex items-center"
               whileHover={{ scale: 1.05 }}
               transition={{ type: "spring", stiffness: 300 }}
             >
-              J'pura Xtreme 2.0
-            </motion.h3>
+              <img 
+                src="/j'Xtreme2.0Flyers.png" 
+                alt="J'pura Xtreme 2.0 Logo" 
+                className="h-24 w-auto object-contain"
+                style={{ maxHeight: '96px' }}
+              />
+            </motion.div>
             <p className="text-muted-foreground">
               The ultimate hackathon experience where innovation meets darkness. Join the digital revolution in Gotham's
               greatest coding challenge.
