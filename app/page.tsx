@@ -112,8 +112,8 @@ export default function HomePage() {
               <img 
                 src="/j'Xtreme2.0Flyers.png" 
                 alt="J'pura Xtreme 2.0 Logo" 
-                className="h-20 w-auto object-contain"
-                style={{ maxHeight: '80px' }}
+                className="h-32 w-auto object-contain"
+                style={{ maxHeight: '128px' }}
               />
             </motion.div>
             <div className="flex gap-6 items-center">
@@ -334,7 +334,7 @@ export default function HomePage() {
           transition={{ duration: 1 }}
           viewport={{ once: true }}
         >
-          <div className="max-w-6xl mx-auto text-center">
+          {/*<div className="max-w-6xl mx-auto text-center">
             <motion.h2
               className="text-4xl md:text-6xl font-bold mb-6 text-glow"
               initial={{ y: 50, opacity: 0 }}
@@ -354,7 +354,7 @@ export default function HomePage() {
                 </Button>
               </Link>
             </motion.div>
-          </div>
+          </div> */}
         </motion.section>
 
         {/* Call to Action Section */}
