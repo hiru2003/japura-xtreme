@@ -79,7 +79,6 @@ export default function HomePage() {
       <div className="min-h-screen relative overflow-hidden">
         {/* Performance-optimized Batman-themed background layers */}
         <AnimatedBackground />
-        <BatmanParticles />
         <BatmanElements />
         <BatmanShapes />
         <BatSignal />
@@ -106,11 +105,16 @@ export default function HomePage() {
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <motion.div
-              className="text-2xl font-bold text-accent"
+              className="flex items-center"
               whileHover={{ scale: 1.05 }}
               transition={{ type: "spring", stiffness: 300 }}
             >
-              J'pura Xtreme 2.0
+              <img 
+                src="/j'Xtreme2.0Flyers.png" 
+                alt="J'pura Xtreme 2.0 Logo" 
+                className="h-20 w-auto object-contain"
+                style={{ maxHeight: '80px' }}
+              />
             </motion.div>
             <div className="flex gap-6 items-center">
               <Link href="/events" className="text-foreground hover:text-accent transition-colors">
