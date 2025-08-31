@@ -35,7 +35,7 @@ export function LeaderboardTable() {
       },
       {
         id: "2",
-        teamName: "Gotham Coders",
+        teamName: "Gotham Coders!",
         university: "University of Colombo",
         track: "AI/ML Innovation",
         score: 2720,
@@ -45,7 +45,7 @@ export function LeaderboardTable() {
       },
       {
         id: "3",
-        teamName: "Wayne Enterprises",
+        teamName: "Wayne Enterprises!",
         university: "SLIIT",
         track: "Cybersecurity",
         score: 2680,

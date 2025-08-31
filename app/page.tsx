@@ -262,9 +262,9 @@ export default function HomePage() {
 
             {(() => {
               const guidelines = [
-                { title: "Who Can Participate", description: "Open to all undergraduates across Sri Lankan universities" },
+                { title: "Who Can Participate", description: "Open to all undergraduates across Sri Lankan universities." },
                 { title: "Team Size", description: "Teams of 3 members each" },
-                { title: "Location", description: "Fully Online Format " },
+                { title: "Location", description: "Fully Online Format Hackathon " },
                 { title: "Registration", description: "All teams are need to be register before the closing date and need to be your official team name as same as your HackerRank account" },
                
               ]
