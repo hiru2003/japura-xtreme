@@ -95,11 +95,11 @@ export default function HomePage() {
           }}
         >
           {/* Overlay for better text readability */}
-          <div className="absolute inset-0 bg-black/10 backdrop-blur-[0.5px]"></div>
+          <div className="absolute inset-0 bg-black/30 backdrop-blur-[0.5px]"></div>
           
                      {/* Navigation */}
            <motion.nav
-             className="relative z-20 flex justify-between items-center px-6 py-3"
+             className="relative z-20 flex justify-between items-center px-4 pt-1 pb-2"
              initial={{ y: -100, opacity: 0 }}
              animate={{ y: 0, opacity: 1 }}
              transition={{ duration: 0.8, ease: "easeOut" }}
@@ -110,13 +110,13 @@ export default function HomePage() {
               transition={{ type: "spring", stiffness: 300 }}
             >
               <img 
-                src="/j'Xtreme2.0Flyers.png" 
+                src="/j'Xtreme2.0Flyers[2].png" 
                 alt="J'pura Xtreme 2.0 Logo" 
-                className="h-40 w-auto object-contain"
-                style={{ maxHeight: '160px' }}
+                className="h-48 w-auto object-contain"
+                style={{ maxHeight: '192px' }}
               />
             </motion.div>
-            <div className="flex gap-6 items-center">
+            <div className="flex gap-3 items-center">
               <Link href="/events" className="text-foreground hover:text-accent transition-colors">
                 {/*Events*/}
               </Link>
