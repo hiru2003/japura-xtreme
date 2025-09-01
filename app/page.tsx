@@ -110,7 +110,7 @@ export default function HomePage() {
               transition={{ type: "spring", stiffness: 300 }}
             >
               <img 
-                src="/j'Xtreme2.0Flyers[1].png" 
+                src="/j'Xtreme2.0Flyers[2].png" 
                 alt="J'pura Xtreme 2.0 Logo" 
                 className="h-48 w-auto object-contain"
                 style={{ maxHeight: '100px' }}
