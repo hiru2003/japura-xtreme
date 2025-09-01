@@ -113,7 +113,7 @@ export default function HomePage() {
                 src="/j'Xtreme2.0Flyers[1].png" 
                 alt="J'pura Xtreme 2.0 Logo" 
                 className="h-48 w-auto object-contain"
-                style={{ maxHeight: '120px' }}
+                style={{ maxHeight: '100px' }}
               />
             </motion.div>
             <div className="flex gap-3 items-center">
@@ -125,7 +125,7 @@ export default function HomePage() {
               </Link>
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Link href="/#">
-                  <Button className="glow-effect">Registration Coming Soon</Button>
+                  <Button className="glow-effect">Registration </Button>
                 </Link>
               </motion.div>
             </div>

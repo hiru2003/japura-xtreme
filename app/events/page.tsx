@@ -54,7 +54,7 @@ export default function EventsPage() {
 
         {/* Navigation */}
         <motion.nav
-          className="relative z-10 flex justify-between items-center p-6"
+          className="relative z-10 flex justify-between items-center p-6 pt-1 pb-2"
           initial={{ y: -100, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8 }}
@@ -68,7 +68,7 @@ export default function EventsPage() {
                 src="/j'Xtreme2.0Flyers[1].png" 
                 alt="J'pura Xtreme 2.0 Logo" 
                 className="h-48 w-auto object-contain"
-                style={{ maxHeight: '120px' }}
+                style={{ maxHeight: '100px' }}
               />
               </motion.div>
           <div className="flex gap-6 items-center">
