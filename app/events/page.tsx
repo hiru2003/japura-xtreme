@@ -59,9 +59,12 @@ export default function EventsPage() {
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8 }}
         >
-          <Link href="/" className="text-2xl font-bold text-accent hover:scale-105 transition-transform">
-            J'pura Xtreme 2.0
-          </Link>
+          <img 
+                src="/j'Xtreme2.0Flyers[1].png" 
+                alt="J'pura Xtreme 2.0 Logo" 
+                className="h-48 w-auto object-contain"
+                style={{ maxHeight: '120px' }}
+              />
           <div className="flex gap-6 items-center">
             <Link href="/" className="text-foreground hover:text-accent transition-colors">
               Home
