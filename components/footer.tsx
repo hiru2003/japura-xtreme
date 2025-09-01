@@ -22,8 +22,6 @@ const LinkedInIcon = () => (
   </svg>
 )
 
-
-
 export function Footer() {
   const socialLinks = [
     { 
@@ -38,25 +36,23 @@ export function Footer() {
       href: "https://www.instagram.com/ieee_usj_cs?igsh=MXEwb25lenQ3bnJsbw==", 
       color: "hover:text-pink-500" 
     },
-    
     { 
       name: "LinkedIn", 
       icon: <LinkedInIcon />, 
-      href: "https://www.linkedin.com/company/ieee-cs-student-branch-chapter-university-of-sri-jayewardenepura/ ", 
+      href: "https://www.linkedin.com/company/ieee-cs-student-branch-chapter-university-of-sri-jayewardenepura/", 
       color: "hover:text-blue-600" 
     },
-    
-    
   ]
 
   return (
     <footer className="relative z-10 border-t border-border/20 bg-background/80 backdrop-blur-sm">
       <div className="max-w-6xl mx-auto px-6 py-12">
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-8 text-center md:text-left">
+          
           {/* Logo and Description */}
           <div className="space-y-4">
             <motion.div
-              className="flex items-center"
+              className="flex justify-center md:justify-start items-center"
               whileHover={{ scale: 1.05 }}
               transition={{ type: "spring", stiffness: 300 }}
             >
@@ -84,8 +80,8 @@ export function Footer() {
               {[
                 { name: "Home", href: "/" },
                 { name: "Events", href: "/events" },
-                { name: "Leaderboard Comming Soon", href: "/#" },
-                { name: "Registration Comming Soon", href: "/#" },
+                { name: "Leaderboard Coming Soon", href: "/#" },
+                { name: "Registration Coming Soon", href: "/#" },
               ].map((link) => (
                 <motion.div key={link.name} whileHover={{ x: 5 }} transition={{ type: "spring", stiffness: 300 }}>
                   <Link href={link.href} className="block text-muted-foreground hover:text-accent transition-colors">
@@ -99,13 +95,10 @@ export function Footer() {
           {/* Contact and Social */}
           <div className="space-y-4">
             <h4 className="text-lg font-semibold text-foreground">Connect</h4>
-            <div className="space-y-2 text-muted-foreground">
-              {/*<p>support@japuraxtreme.com</p>
-              <p>+94 XX XXX XXXX</p>*/}
-            </div>
+            <div className="space-y-2 text-muted-foreground"></div>
 
             {/* Social Icons */}
-            <div className="flex gap-4">
+            <div className="flex justify-center md:justify-start gap-4">
               {socialLinks.map((social, index) => (
                 <motion.a
                   key={social.name}
@@ -133,7 +126,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <motion.div
-          className="mt-8 pt-8 border-t border-border/20 flex flex-col md:flex-row justify-between items-center gap-4"
+          className="mt-8 pt-8 border-t border-border/20 flex flex-col md:flex-row justify-center md:justify-between items-center gap-4 text-center md:text-left"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 0.8 }}
@@ -141,7 +134,7 @@ export function Footer() {
           <p className="text-sm text-muted-foreground">
             © 2025 J'pura Xtreme 2.0. IEEE Student Branch of University of Sri Jayewardenepura
           </p>
-          <div className="flex gap-6 text-sm">
+          <div className="flex flex-wrap justify-center md:justify-end gap-6 text-sm">
             <Link href="#" className="text-muted-foreground hover:text-accent transition-colors">
               Privacy Policy
             </Link>
