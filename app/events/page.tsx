@@ -59,22 +59,26 @@ export default function EventsPage() {
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8 }}
         >
+          <motion.div
+              className="flex items-center"
+              whileHover={{ scale: 1.05 }}
+              transition={{ type: "spring", stiffness: 300 }}
+            >
           <img 
                 src="/j'Xtreme2.0Flyers[1].png" 
                 alt="J'pura Xtreme 2.0 Logo" 
                 className="h-48 w-auto object-contain"
                 style={{ maxHeight: '120px' }}
               />
+              </motion.div>
           <div className="flex gap-6 items-center">
-            <Link href="/" className="text-foreground hover:text-accent transition-colors">
-              Home
+            <Link href="/" className="glow-effect">
+              <Button className="glow-effect">Home</Button>
             </Link>
-            <Link href="/leaderboard" className="text-foreground hover:text-accent transition-colors">
-              
-            </Link>
-            <Link href="/register">
+            
+           {/* <Link href="/register">
               <Button className="glow-effect">Register Now</Button>
-            </Link>
+            </Link>*/}
           </div>
         </motion.nav>
 
