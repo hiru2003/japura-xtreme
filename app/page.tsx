@@ -13,6 +13,11 @@ import { motion } from "framer-motion"
 import Link from "next/link"
 import { useEffect, useState } from "react"
 import TimelineWithProgress from "@/components/timeline"
+import localFont from "next/font/local";
+
+const batmanFont = localFont({
+  src: './batman.ttf'
+})
 
 const timeline = [
 	{
@@ -93,8 +98,9 @@ export default function HomePage() {
 				<section
 					className="relative z-10 min-h-screen"
 					style={{
-						backgroundImage: 'url("/batman city.png")',
+						backgroundImage: 'url("/main-bg.webp")',
 						backgroundSize: 'cover',
+            backgroundAttachment: 'fixed',
 						backgroundPosition: 'center',
 						backgroundRepeat: 'no-repeat',
 					}}
@@ -130,7 +136,7 @@ export default function HomePage() {
 							</Link>
 							<motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
 								<Link href="/#">
-									<Button className="glow-effect">Registration opens Soon! </Button>
+									<Button>Registration opens Soon! </Button>
 								</Link>
 							</motion.div>
 						</div>
@@ -144,6 +150,7 @@ export default function HomePage() {
 								initial={{ scale: 0.5, opacity: 0 }}
 								animate={{ scale: 1, opacity: 1 }}
 								transition={{ duration: 1, ease: "easeOut" }}
+                 style={batmanFont.style}
 							>
 								J'PURA
 								{/* <br/> */}
@@ -152,6 +159,7 @@ export default function HomePage() {
 									initial={{ x: -100, opacity: 0 }}
 									animate={{ x: 0, opacity: 1 }}
 									transition={{ delay: 0.5, duration: 0.8 }}
+                   style={batmanFont.style}
 								>
 									X
 								</motion.span>
@@ -176,7 +184,7 @@ export default function HomePage() {
 							>
 								<motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
 									<Link href="/#">
-										<Button size="lg" className="glow-effect text-lg px-8 py-4">
+										<Button size="lg" className="text-lg px-8 py-4">
 											REGISTRATION OPENS SOON!
 										</Button>
 									</Link>
