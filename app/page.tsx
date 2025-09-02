@@ -433,7 +433,7 @@ export default function HomePage() {
             </motion.h2>
             <p className="text-xl mb-8 text-muted-foreground">
               Will you answer? Join the ranks of digital vigilantes and code
-              your way to victory.
+              your way to victory..
             </p>
             <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
               <Link href="/#">
