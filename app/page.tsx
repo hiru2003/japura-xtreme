@@ -169,7 +169,7 @@ export default function HomePage() {
       transition={{ delay: 1, duration: 0.8 }}
     >
       Enter the digital realm where innovation meets darkness. Code your way through the shadows and
-      emerge victorious in one of Sri Lanka's greatest hackathons.
+      emerge victorious in one of Sri Lanka's greatest hackathons..
     </motion.p>
 
     <motion.div
