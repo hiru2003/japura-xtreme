@@ -348,7 +348,7 @@ export default function HomePage() {
 
               {[
                 { icon: "🕗", text: "A 24-hours coding marathon designed to test your logical thinking, problem-solving, and coding skills." },
-                { icon: "🌐", text: "Acts as a preparatory platform for the IEEEXtreme 19.0 Global Hackathon, inspiring students to compete at an international level." },
+                { icon: "🌐", text: "Acts as a preparatory platform for the IEEEXtreme 19.0 Global Hackathon, inspiring students to compete at the international grounds." },
                 { icon: "💻", text: "Fully Online Format – inclusive participation from universities across Sri Lanka." },
                 { icon: "🤝", text: "Encourages teamwork, innovation, and collaboration among undergraduates." },
               ].map((item, index) => (

@@ -64,12 +64,13 @@ export function Footer() {
               />
             </motion.div>
             <p className="text-muted-foreground">
-              The ultimate hackathon experience where innovation meets darkness. Join the digital revolution in Gotham's
-              greatest coding challenge.
+              The ultimate hackathon experience where innovation meets darkness. Join the digital revolution in one of Sri Lanka's
+              greatest Hackathons.
             </p>
-            <div className="text-sm text-muted-foreground">
+            <div className="text-xs text-muted-foreground ">
               <p>September 2025</p>
-              <p>University of Sri Jayewardenepura</p>
+              <p>Computer Society Chapter</p>
+              <p>IEEE Student Branch - University of Sri Jayewardenepura</p>
             </div>
           </div>
 
@@ -131,8 +132,9 @@ export function Footer() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 0.8 }}
         >
-          <p className="text-sm text-muted-foreground">
-            © 2025 J'pura Xtreme 2.0. IEEE Student Branch of University of Sri Jayewardenepura
+          <p className="text-xs text-muted-foreground">
+            © 2025 all rights reserved. <br/>
+            J'pura Xtreme 2.0 by IEEE computer society chapter - IEEE Student Branch - University of Sri Jayewardenepura.
           </p>
           <div className="flex flex-wrap justify-center md:justify-end gap-6 text-sm">
             <Link href="#" className="text-muted-foreground hover:text-accent transition-colors">
