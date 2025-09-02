@@ -11,49 +11,172 @@ import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { motion } from "framer-motion"
 import Link from "next/link"
-import { useEffect, useState } from "react"
+import { useEffect, useState, useRef } from "react"
 import { TimelineEvent } from "@/components/timeline-event"
 
 const timeline = [
   {
     title: "Registration Opening",
-    time: "8:00 AM",
-    date: "September 01",
+    time: "September 03",
+    date: "6.00 PM",
     description:
       "Participants can sign up and form their teams as registration opens for all eligible students ready to embark on this exciting coding journey.",
-    location: "Main Auditorium",
+    type: "ceremony" as const,
+  },
+  {
+    title: "Algo Ace x J\'pura Xtreme 2.0 workshop",
+    time: "",
+    date: "(TBD)",
+    description:
+      "A dedicated session to guide participants through the hackathon process, rules, and expectations—ensuring everyone is prepared and inspired.",
+    
     type: "ceremony" as const,
   },
   {
     title: "Awareness Session",
-    time: "9:00 AM",
-    date: "September 10",
+    time: "",
+    date: "(TBD)",
     description:
       "A dedicated session to guide participants through the hackathon process, rules, and expectations—ensuring everyone is prepared and inspired.",
-    location: "All Venues",
+    
     type: "ceremony" as const,
   },
   {
     title: "Registration Closing",
-    time: "11:00 AM",
-    date: "September 23",
+    time: "September 27",
+    date: "12.00 PM",
     description:
       "Once the deadline is reached, registration is officially closed. Teams are finalized, and the stage is set.",
-    location: "Workshop Rooms",
+   
     type: "workshop" as const,
   },
   {
     title: "Hackathon Day",
-    time: "1:00 PM",
-    date: "September 24",
-    description: "An 8-hour coding marathon designed to test participants’ logical thinking, problem-solving, and coding skills.",
-    location: "Cafeteria",
+    time: "October 04",
+    date: "5.30 AM",
+    description: "The ultimate day of the hackathon, the competition kicks off for 24 hours of intense coding, collaboration and creativity.",
+    
     type: "break" as const,
   },
-  
- 
-  
 ]
+
+// New timeline component: a vertical "actual" timeline with a scroll-driven fill
+function TimelineWithProgress({ items }: { items: typeof timeline }) {
+  const containerRef = useRef<HTMLDivElement | null>(null)
+  const [progress, setProgress] = useState(0)
+  const itemRefs = useRef<Array<HTMLDivElement | null>>([])
+
+  useEffect(() => {
+    const update = () => {
+      const el = containerRef.current
+      if (!el) return
+      const rect = el.getBoundingClientRect()
+
+      // Calculate progress as portion of the timeline that has entered the viewport.
+      // Adjust formula to taste.
+      const total = rect.height + window.innerHeight
+      const visible = window.innerHeight - rect.top
+      let p = visible / total
+      p = Math.min(Math.max(p, 0), 1)
+      setProgress(p)
+    }
+
+    update()
+    window.addEventListener("scroll", update, { passive: true })
+    window.addEventListener("resize", update)
+    return () => {
+      window.removeEventListener("scroll", update)
+      window.removeEventListener("resize", update)
+    }
+  }, [])
+
+  // Intersection observer for per-item reveal animation
+  useEffect(() => {
+    const obs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const target = entry.target as HTMLElement
+          if (entry.isIntersecting) target.dataset.visible = "true"
+        })
+      },
+      { root: null, rootMargin: "0px", threshold: 0.2 }
+    )
+
+    itemRefs.current.forEach((el) => {
+      if (el) obs.observe(el)
+    })
+
+    return () => obs.disconnect()
+  }, [items])
+
+  return (
+    <div ref={containerRef} className="relative py-8">
+      <div className="max-w-4xl mx-auto">
+        <div className="relative pl-12">
+          {/* Track */}
+          <div className="absolute left-5 top-0 bottom-0 w-1 bg-accent/20 rounded">
+            <div
+              className="absolute left-0 top-0 w-full bg-accent rounded origin-top"
+              style={{ height: `${progress * 100}%`, transition: "height 300ms linear" }}
+            />
+          </div>
+
+          {/* Items */}
+          <div className="space-y-10">
+            {items.map((ev, idx) => (
+              <div
+                key={idx}
+                ref={(el) => (itemRefs.current[idx] = el)}
+                // data-visible attribute will be toggled by IntersectionObserver
+                data-visible="false"
+                className="flex items-start gap-6"
+              >
+                {/* Dot + time */}
+                <div className="w-12 flex flex-col items-center">
+                  <div className="relative">
+                    <div
+                      className={`w-5 h-5 rounded-full border-2 border-accent bg-background transform transition-transform duration-400 ${
+                        // simple CSS reveal: when data-visible="true" scale up
+                        // tailwind doesn't read data-attrs, so we use inline style below
+                        ""
+                      }`}
+                      style={{
+                        transform: (itemRefs.current[idx]?.dataset.visible === "true") ? "scale(1)" : "scale(0.6)",
+                        transition: "transform 400ms cubic-bezier(.2,.9,.2,1)"
+                      }}
+                    />
+                  </div>
+                  <div className="mt-2 text-xs text-muted-foreground text-center">
+                    <div className="font-semibold text-foreground">{ev.time}</div>
+                    <div className="">{ev.date}</div>
+                  </div>
+                </div>
+
+                {/* Card */}
+                <motion.div
+                  className="flex-1"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={(itemRefs.current[idx]?.dataset.visible === "true") ? { opacity: 1, y: 0 } : {}}
+                  transition={{ duration: 0.45, ease: "easeOut", delay: idx * 0.06 }}
+                >
+                  <Card className="p-6 bg-card/80 backdrop-blur-sm border-accent/30 hover:border-accent/60 transition-all">
+                    <div className="flex items-start justify-between mb-3">
+                      <div className="flex items-center gap-3">
+                        <h3 className="text-xl font-bold text-foreground">{ev.title}</h3>
+                      </div>
+                      <div className="text-sm text-muted-foreground">{ev.location}</div>
+                    </div>
+                    <p className="text-muted-foreground leading-relaxed">{ev.description}</p>
+                  </Card>
+                </motion.div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
 
 export default function HomePage() {
   const [isReducedMotion, setIsReducedMotion] = useState(false)
@@ -125,7 +248,7 @@ export default function HomePage() {
               </Link>
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Link href="/#">
-                  <Button className="glow-effect">Registration Soon </Button>
+                  <Button className="glow-effect">Registration opens Soon! </Button>
                 </Link>
               </motion.div>
             </div>
@@ -172,7 +295,7 @@ export default function HomePage() {
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Link href="/#">
                   <Button size="lg" className="glow-effect text-lg px-8 py-4">
-                    REGISTRATION COMMING SOON
+                    REGISTRATION OPENS SOON!
                   </Button>
                 </Link>
               </motion.div>
@@ -217,15 +340,15 @@ export default function HomePage() {
                   <div className="flex items-start gap-4">
                     <span className="text-3xl">🏁</span>
                     <p className="text-muted-foreground leading-relaxed">
-                      J’pura Xtreme 2.0 is an island-wide, inter-university coding hackathon organized by the IEEE Student Branch – USJ.
+                      J’pura Xtreme 2.0 is an island-wide, inter-university coding hackathon organized by Computer Society Chapter - IEEE Student Branch of University of Sri Jayewardenepura.
                     </p>
                   </div>
                 </Card>
               </motion.div>
 
               {[
-                { icon: "🕗", text: "An 8-hour coding marathon designed to test participants’ logical thinking, problem-solving, and coding skills." },
-                { icon: "🌐", text: "Acts as a preparatory platform for the IEEEXtreme Global Hackathon, inspiring students to compete at an international level." },
+                { icon: "🕗", text: "A 24-hours coding marathon designed to test your logical thinking, problem-solving, and coding skills." },
+                { icon: "🌐", text: "Acts as a preparatory platform for the IEEEXtreme 19.0 Global Hackathon, inspiring students to compete at an international level." },
                 { icon: "💻", text: "Fully Online Format – inclusive participation from universities across Sri Lanka." },
                 { icon: "🤝", text: "Encourages teamwork, innovation, and collaboration among undergraduates." },
               ].map((item, index) => (
@@ -263,10 +386,10 @@ export default function HomePage() {
 
             {(() => {
               const guidelines = [
-                { title: "Who Can Participate", description: "Open to all undergraduates across Sri Lankan universities." },
-                { title: "Team Size", description: "Teams of 3 members each" },
-                { title: "Location", description: "Fully Online Format Hackathon " },
-                { title: "Registration", description: "All teams are need to be register before the closing date and need to be your official team name as same as your HackerRank account" },
+                { title: "Who Can Participate", description: "Open to all university undergraduates across all Sri Lankan universities. No prior experience required." },
+                { title: "Team Size", description: "Teams of maximum of 3 members. You can compete either individually or as a team of 2 or 3 members." },
+                { title: "Location", description: "Fully Online Format Hackathon! All teams are need to be registered online and compete through HackerRank" },
+                { title: "Registration", description: "All teams are need to be registered before the closing date and need to be your official team name as same as your HackerRank account handle!" },
                
               ]
 
@@ -307,7 +430,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Timeline Section */}
+        {/* Timeline Section (replaced with TimelineWithProgress) */}
         <section className="relative z-10 px-6 pb-12">
           <div className="max-w-4xl mx-auto">
             <motion.h2
@@ -319,11 +442,9 @@ export default function HomePage() {
             >
               Event Timeline
             </motion.h2>
-            <div className="relative">
-              {timeline.map((event, index) => (
-                <TimelineEvent key={index} {...event} index={index} />
-              ))}
-            </div>
+
+            {/* New timeline that fills as user scrolls */}
+            <TimelineWithProgress items={timeline} />
           </div>
         </section>
 
@@ -348,7 +469,7 @@ export default function HomePage() {
             <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
               <Link href="/#">
                 <Button size="lg" className="glow-effect text-xl px-12 py-6">
-                  Registration Soon!
+                  Registration opens Soon!
                 </Button>
               </Link>
             </motion.div>
@@ -359,4 +480,4 @@ export default function HomePage() {
       </div>
     </PageTransition>
   )
-} 
+}
