@@ -138,7 +138,7 @@ export function LeaderboardTable() {
   const getRankGlow = (rank: number) => {
     switch (rank) {
       case 1:
-        return "shadow-lg shadow-yellow-500/50 border-yellow-500/50"
+        return "shadow-lg shadow-[oklch(0.72_0.17_58)/0.5] border-[oklch(0.72_0.17_58)/0.5]"
       case 2:
         return "shadow-lg shadow-gray-400/50 border-gray-400/50"
       case 3:

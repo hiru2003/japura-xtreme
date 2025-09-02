@@ -36,7 +36,7 @@ export function TimelineEvent({ title, time, date, description, location, type, 
       case "competition":
         return "border-accent/50"
       case "ceremony":
-        return "border-yellow-500/50"
+        return "border-accent/50"
       case "break":
         return "border-green-500/50"
       default:

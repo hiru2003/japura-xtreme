@@ -95,7 +95,7 @@ export default function HomePage() {
           }}
         >
           {/* Overlay for better text readability */}
-          <div className="absolute inset-0 bg-black/30 backdrop-blur-[0.5px]"></div>
+          <div className="absolute inset-0 bg-black/60 backdrop-blur-[0.5px]"></div>
           
                      {/* Navigation */}
            <motion.nav
