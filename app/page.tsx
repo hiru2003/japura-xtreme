@@ -90,8 +90,7 @@ export default function HomePage() {
 			<div className="min-h-screen relative overflow-hidden">
 				{/* Performance-optimized Batman-themed background layers */}
 				<AnimatedBackground />
-				<BatmanElements />
-				<BatmanShapes />
+				
 				<BatSignal />
 
 				{/* Hero Section with Navbar Background */}
