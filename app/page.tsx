@@ -137,64 +137,68 @@ export default function HomePage() {
 					</motion.nav>
 
 					{/* Hero Content */}
-					<div className="relative z-20 flex flex-col items-center justify-center min-h-[80vh] text-center px-6">
-						<div className="max-w-4xl mx-auto">
-							<motion.h1
-								className="text-6xl md:text-8xl font-bold mb-6 text-glow"
-								initial={{ scale: 0.5, opacity: 0 }}
-								animate={{ scale: 1, opacity: 1 }}
-								transition={{ duration: 1, ease: "easeOut" }}
-							>
-								J'PURA
-								{/* <br/> */}
-								<motion.span
-									className="text-accent text-[1.25em] md:text-[1.35em] leading-none"
-									initial={{ x: -100, opacity: 0 }}
-									animate={{ x: 0, opacity: 1 }}
-									transition={{ delay: 0.5, duration: 0.8 }}
-								>
-									X
-								</motion.span>
-								TREME 2.0
-							</motion.h1>
+<div className="relative z-20 flex flex-col items-center justify-center min-h-[70vh] md:min-h-[80vh] text-center px-4 sm:px-6">
+  <div className="max-w-4xl mx-auto">
+    <motion.h1
+      className="text-4xl sm:text-5xl md:text-7xl font-bold mb-6 text-glow break-words"
+      initial={{ scale: 0.5, opacity: 0 }}
+      animate={{ scale: 1, opacity: 1 }}
+      transition={{ duration: 1, ease: "easeOut" }}
+    >
+      J'PURA
+      <motion.span
+        className="text-accent text-[1.1em] sm:text-[1.25em] md:text-[1.35em] leading-none"
+        initial={{ x: -100, opacity: 0 }}
+        animate={{ x: 0, opacity: 1 }}
+        transition={{ delay: 0.5, duration: 0.8 }}
+      >
+        X
+      </motion.span>
+      TREME 2.0
+    </motion.h1>
 
-							<motion.p
-								className="text-xl md:text-2xl mb-8 text-muted-foreground max-w-2xl mx-auto"
-								initial={{ y: 50, opacity: 0 }}
-								animate={{ y: 0, opacity: 1 }}
-								transition={{ delay: 1, duration: 0.8 }}
-							>
-								Enter the digital realm where innovation meets darkness. Code your way through the shadows and emerge
-								victorious in one of Sri Lanka's greatest hackathons.
-							</motion.p>
+    <motion.p
+      className="text-base sm:text-lg md:text-2xl mb-8 text-muted-foreground max-w-2xl mx-auto px-2"
+      initial={{ y: 50, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ delay: 1, duration: 0.8 }}
+    >
+      Enter the digital realm where innovation meets darkness. Code your way through the shadows and
+      emerge victorious in one of Sri Lanka's greatest hackathons.
+    </motion.p>
 
-							<motion.div
-								className="flex flex-col sm:flex-row gap-4 justify-center"
-								initial={{ y: 50, opacity: 0 }}
-								animate={{ y: 0, opacity: 1 }}
-								transition={{ delay: 1.5, duration: 0.8 }}
-							>
-								<motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-									<Link href="/#">
-										<Button size="lg" className="glow-effect text-lg px-8 py-4">
-											REGISTRATION OPENS SOON!
-										</Button>
-									</Link>
-								</motion.div>
-								<motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-									<Link href="/events">
-										<Button
-											variant="outline"
-											size="lg"
-											className="text-lg px-8 py-4 border-accent text-accent hover:bg-accent hover:text-background bg-transparent"
-										>
-											VIEW EVENTS
-										</Button>
-									</Link>
-								</motion.div>
-							</motion.div>
-						</div>
-					</div>
+    <motion.div
+      className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center"
+      initial={{ y: 50, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ delay: 1.5, duration: 0.8 }}
+    >
+      <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+        <Link href="/#">
+          <Button
+            size="lg"
+            className="glow-effect text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto"
+          >
+            REGISTRATION OPENS SOON!
+          </Button>
+        </Link>
+      </motion.div>
+
+      <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+        <Link href="/events">
+          <Button
+            variant="outline"
+            size="lg"
+            className="text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto border-accent text-accent hover:bg-accent hover:text-background bg-transparent"
+          >
+            VIEW EVENTS
+          </Button>
+        </Link>
+      </motion.div>
+    </motion.div>
+  </div>
+</div>
+
 				</section>
 
 				{/* About Section */}
