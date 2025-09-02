@@ -65,7 +65,7 @@ export function Footer() {
             </motion.div>
             <p className="text-muted-foreground">
               The ultimate hackathon experience where innovation meets darkness. Join the digital revolution in one of Sri Lanka's
-              greatest Hackathons.
+              greatest Hackathons..
             </p>
             <div className="text-xs text-muted-foreground ">
               <p>September 2025</p>
