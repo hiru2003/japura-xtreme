@@ -102,6 +102,7 @@ export default function HomePage() {
           className="relative z-10 min-h-screen"
           style={{
             backgroundImage: 'url("/main-bg.webp")',
+            backgroundColor:'black',
             backgroundSize: "cover",
             backgroundAttachment: "fixed",
             backgroundPosition: "center",
@@ -177,16 +178,15 @@ export default function HomePage() {
                 TREME 2.0
               </motion.h1>
 
-              <motion.p
-                className="text-base sm:text-lg md:text-1xl mb-8 text-muted-foreground max-w-2xl mx-auto px-2"
-                initial={{ y: 50, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ delay: 1, duration: 0.8 }}
-              >
-                Enter the digital realm where innovation meets darkness. Code
-                your way through the shadows and emerge victorious in one of Sri
-                Lanka's greatest hackathons.
-              </motion.p>
+    <motion.p
+      className="text-base sm:text-lg md:text-2xl mb-8 text-muted-foreground max-w-2xl mx-auto px-2"
+      initial={{ y: 50, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ delay: 1, duration: 0.8 }}
+    >
+      Enter the digital realm where innovation meets darkness. Code your way through the shadows and
+      emerge victorious in one of Sri Lanka's greatest hackathons.
+    </motion.p>
 
               <motion.div
                 className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center"
@@ -437,7 +437,7 @@ export default function HomePage() {
             </p>
             <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
               <Link href="/#">
-                <Button size="lg" className="glow-effect =text-xl px-12 py-6">
+                <Button size="lg" className="text-glow =text-xl px-12 py-6 border-1 border-amber-600">
                   Registration opens Soon!
                 </Button>
               </Link>
