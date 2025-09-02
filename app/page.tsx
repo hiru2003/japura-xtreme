@@ -178,16 +178,15 @@ export default function HomePage() {
                 TREME 2.0
               </motion.h1>
 
-              <motion.p
-                className="text-base sm:text-lg md:text-1xl mb-8 text-muted-foreground max-w-2xl mx-auto px-2"
-                initial={{ y: 50, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ delay: 1, duration: 0.8 }}
-              >
-                Enter the digital realm where innovation meets darkness. Code
-                your way through the shadows and emerge victorious in one of Sri
-                Lanka's greatest hackathons.
-              </motion.p>
+    <motion.p
+      className="text-base sm:text-lg md:text-2xl mb-8 text-muted-foreground max-w-2xl mx-auto px-2"
+      initial={{ y: 50, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ delay: 1, duration: 0.8 }}
+    >
+      Enter the digital realm where innovation meets darkness. Code your way through the shadows and
+      emerge victorious in one of Sri Lanka's greatest hackathons.
+    </motion.p>
 
               <motion.div
                 className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center"
