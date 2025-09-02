@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
-import { GeistSans } from 'geist/font/sans'
-import { GeistMono } from 'geist/font/mono'
+import { Montserrat } from 'next/font/google'
 import './globals.css'
 
 export const metadata: Metadata = {
   title: 'J\'pura Xtreme 2.0',
-  description: 'The ultimate hackathon experience where innovation meets darkness. Join the digital revolution in Gotham\'s greatest coding challenge.',
+  description: 'The ultimate hackathon experience where innovation meets darkness. Join the digital revolution in one of Sri Lanka\'s greatest Hackathons.',
   generator: 'Next.js',
   icons: {
     icon: '/Event Logo.jpg',
@@ -14,22 +13,15 @@ export const metadata: Metadata = {
   },
 }
 
+const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-sans' })
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <style>{`
-html {
-  font-family: ${GeistSans.style.fontFamily};
-  --font-sans: ${GeistSans.variable};
-  --font-mono: ${GeistMono.variable};
-}
-        `}</style>
-      </head>
+    <html lang="en" className={montserrat.className}>
       <body>{children}</body>
     </html>
   )

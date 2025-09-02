@@ -141,15 +141,16 @@ export default function HomePage() {
               transition={{ duration: 1, ease: "easeOut" }}
             >
               J'PURA
-             <br/>
+             {/* <br/> */}
               <motion.span
-                className="text-accent"
+                className="text-accent text-[1.25em] md:text-[1.35em] leading-none"
                 initial={{ x: -100, opacity: 0 }}
                 animate={{ x: 0, opacity: 1 }}
                 transition={{ delay: 0.5, duration: 0.8 }}
               >
-                XTREME 2.0
+                X
               </motion.span>
+              TREME 2.0
             </motion.h1>
 
             <motion.p
@@ -159,7 +160,7 @@ export default function HomePage() {
               transition={{ delay: 1, duration: 0.8 }}
             >
               Enter the digital realm where innovation meets darkness. Code your way through the shadows and emerge
-              victorious in Gotham's greatest hackathon.
+              victorious in one of Sri Lanka's greatest hackathons.
             </motion.p>
 
             <motion.div
@@ -201,7 +202,7 @@ export default function HomePage() {
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
             >
-              About J'pura Xtreme 2.0
+              About J'puraXtreme 2.0
             </motion.h2>
 
             <div className="grid md:grid-cols-2 gap-6">
