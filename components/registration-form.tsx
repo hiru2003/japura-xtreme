@@ -330,12 +330,14 @@ export function RegistrationForm() {
                        className="h-12 text-base border border-border focus:border-accent"
                        required
                      />
-                    <Alert className="bg-blue-50 border-blue-200">
-                      <Info className="h-4 w-4 text-blue-600" />
-                      <AlertDescription className="text-blue-800 text-xs">
-                        Team name must match your HackerRank account name
-                      </AlertDescription>
-                    </Alert>
+                                         <div className="inline-flex items-center gap-2 rounded-lg bg-black/80 border border-accent/30 px-3 py-2 backdrop-blur-sm shadow-lg">
+                       <Info className="h-4 w-4 text-accent" />
+                       <div className="text-xs">
+                         <p className="font-medium text-white">
+                           Team name must match your HackerRank account name
+                         </p>
+                       </div>
+                     </div>
                   </div>
 
                   <div className="space-y-2">
@@ -532,115 +534,115 @@ export function RegistrationForm() {
                     </AlertDescription>
                   </Alert>
 
-                  {/* WhatsApp Group Invitation */}
-                  <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.2, duration: 0.5 }}
-                    className="relative overflow-hidden rounded-xl border-2 border-green-200 bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50 p-6 shadow-lg"
-                  >
-                    {/* Background Pattern */}
-                    <div className="absolute inset-0 opacity-5">
-                      <div className="absolute -top-4 -right-4 h-32 w-32 rounded-full bg-green-400"></div>
-                      <div className="absolute -bottom-4 -left-4 h-24 w-24 rounded-full bg-emerald-400"></div>
-                    </div>
+                                     {/* WhatsApp Group Invitation */}
+                   <motion.div
+                     initial={{ opacity: 0, y: 20 }}
+                     animate={{ opacity: 1, y: 0 }}
+                     transition={{ delay: 0.2, duration: 0.5 }}
+                     className="relative overflow-hidden rounded-xl border-2 border-accent/30 bg-gradient-to-br from-black/90 via-gray-900/90 to-black/90 p-6 shadow-2xl backdrop-blur-sm"
+                   >
+                     {/* Background Pattern */}
+                     <div className="absolute inset-0 opacity-10">
+                       <div className="absolute -top-4 -right-4 h-32 w-32 rounded-full bg-accent"></div>
+                       <div className="absolute -bottom-4 -left-4 h-24 w-24 rounded-full bg-accent/60"></div>
+                     </div>
 
-                    <div className="relative z-10 text-center">
-                      {/* Header */}
-                      <div className="mb-4 flex items-center justify-center gap-3">
-                        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-green-100">
-                          <MessageCircle className="h-6 w-6 text-green-600" />
-                        </div>
-                        <div>
-                          <h3 className="text-lg font-bold text-green-800">
-                            🎉 Welcome to J'puraXtreme 2.0!
-                          </h3>
-                          <p className="text-sm text-green-600">
-                            Join our exclusive WhatsApp community
-                          </p>
-                        </div>
-                      </div>
+                     <div className="relative z-10 text-center">
+                       {/* Header */}
+                       <div className="mb-4 flex items-center justify-center gap-3">
+                         <div className="flex h-12 w-12 items-center justify-center rounded-full bg-accent/20 border border-accent/30">
+                           <MessageCircle className="h-6 w-6 text-accent" />
+                         </div>
+                         <div>
+                           <h3 className="text-lg font-bold text-white">
+                             🎉 Welcome to J'puraXtreme 2.0!
+                           </h3>
+                           <p className="text-sm text-accent/80">
+                             Join our exclusive WhatsApp community
+                           </p>
+                         </div>
+                       </div>
 
-                      {/* Benefits */}
-                      <div className="mb-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
-                        <div className="flex flex-col items-center gap-2">
-                          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-100">
-                            <Users className="h-5 w-5 text-blue-600" />
-                          </div>
-                          <p className="text-xs font-medium text-gray-700">
-                            Connect with<br />fellow participants
-                          </p>
-                        </div>
-                        <div className="flex flex-col items-center gap-2">
-                          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-purple-100">
-                            <MessageCircle className="h-5 w-5 text-purple-600" />
-                          </div>
-                          <p className="text-xs font-medium text-gray-700">
-                            Get real-time<br />updates & announcements
-                          </p>
-                        </div>
-                        <div className="flex flex-col items-center gap-2">
-                          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-orange-100">
-                            <Trophy className="h-5 w-5 text-orange-600" />
-                          </div>
-                          <p className="text-xs font-medium text-gray-700">
-                            Share strategies<br />& tips
-                          </p>
-                        </div>
-                      </div>
+                       {/* Benefits */}
+                       <div className="mb-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                         <div className="flex flex-col items-center gap-2">
+                           <div className="flex h-10 w-10 items-center justify-center rounded-full bg-accent/20 border border-accent/30">
+                             <Users className="h-5 w-5 text-accent" />
+                           </div>
+                           <p className="text-xs font-medium text-gray-300">
+                             Connect with<br />fellow participants
+                           </p>
+                         </div>
+                         <div className="flex flex-col items-center gap-2">
+                           <div className="flex h-10 w-10 items-center justify-center rounded-full bg-accent/20 border border-accent/30">
+                             <MessageCircle className="h-5 w-5 text-accent" />
+                           </div>
+                           <p className="text-xs font-medium text-gray-300">
+                             Get real-time<br />updates & announcements
+                           </p>
+                         </div>
+                         <div className="flex flex-col items-center gap-2">
+                           <div className="flex h-10 w-10 items-center justify-center rounded-full bg-accent/20 border border-accent/30">
+                             <Trophy className="h-5 w-5 text-accent" />
+                           </div>
+                           <p className="text-xs font-medium text-gray-300">
+                             Share strategies<br />& tips
+                           </p>
+                         </div>
+                       </div>
 
-                      {/* WhatsApp Button */}
-                      <motion.a
-                        href="https://chat.whatsapp.com/FjeQrU4CDTzFL2BDBaTPrX?mode=ac_t"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="group inline-flex items-center gap-3 rounded-full bg-green-500 px-8 py-4 text-white shadow-lg transition-all duration-300 hover:bg-green-600 hover:shadow-xl hover:scale-105"
-                        whileHover={{ scale: 1.05 }}
-                        whileTap={{ scale: 0.95 }}
-                      >
-                        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white/20">
-                          <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
-                          </svg>
-                        </div>
-                        <span className="font-semibold">Join WhatsApp Group</span>
-                        <motion.div
-                          animate={{ x: [0, 4, 0] }}
-                          transition={{ duration: 1.5, repeat: Infinity }}
-                          className="text-green-100"
-                        >
-                          →
-                        </motion.div>
-                      </motion.a>
+                       {/* WhatsApp Button */}
+                       <motion.a
+                         href="https://chat.whatsapp.com/FjeQrU4CDTzFL2BDBaTPrX?mode=ac_t"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         className="group inline-flex items-center gap-3 rounded-full bg-accent px-8 py-4 text-black font-bold shadow-lg transition-all duration-300 hover:bg-accent/80 hover:shadow-xl hover:scale-105 border border-accent/50"
+                         whileHover={{ scale: 1.05 }}
+                         whileTap={{ scale: 0.95 }}
+                       >
+                         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-black/20">
+                           <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                             <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                           </svg>
+                         </div>
+                         <span className="font-semibold">Join WhatsApp Group</span>
+                         <motion.div
+                           animate={{ x: [0, 4, 0] }}
+                           transition={{ duration: 1.5, repeat: Infinity }}
+                           className="text-black/70"
+                         >
+                           →
+                         </motion.div>
+                       </motion.a>
 
-                      {/* Additional Info */}
-                      <p className="mt-4 text-xs text-green-600">
-                        📱 Click the button above to join our exclusive community!<br />
-                        💬 Stay updated with event announcements, coding challenges, and more!
-                      </p>
-                    </div>
-                  </motion.div>
+                       {/* Additional Info */}
+                       <p className="mt-4 text-xs text-gray-400">
+                         📱 Click the button above to join our exclusive community!<br />
+                         💬 Stay updated with event announcements, coding challenges, and more!
+                       </p>
+                     </div>
+                   </motion.div>
                 </motion.div>
               )}
-              {/* WhatsApp Group Caption */}
-              <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.8, duration: 0.5 }}
-                  className="mt-6 text-center"
-                >
-                  <div className="inline-flex items-center gap-2 rounded-lg bg-blue-50 border border-blue-200 px-4 py-3">
-                    <MessageCircle className="h-5 w-5 text-blue-600" />
-                    <div className="text-sm">
-                      <p className="font-medium text-blue-800">
-                        📱 Join Our WhatsApp Community After Registration. Link   Will Provide After Successfull Registration!
-                      </p>
-                      <p className="text-blue-600 text-xs mt-1">
-                        Stay connected with fellow participants and get real-time updates
-                      </p>
-                    </div>
-                  </div>
-                </motion.div>
+                             {/* WhatsApp Group Caption */}
+               <motion.div
+                   initial={{ opacity: 0, y: 10 }}
+                   animate={{ opacity: 1, y: 0 }}
+                   transition={{ delay: 0.8, duration: 0.5 }}
+                   className="mt-6 text-center"
+                 >
+                   <div className="inline-flex items-center gap-2 rounded-lg bg-black/80 border border-accent/30 px-4 py-3 backdrop-blur-sm shadow-lg">
+                     <MessageCircle className="h-5 w-5 text-accent" />
+                     <div className="text-sm">
+                       <p className="font-medium text-white">
+                         📱 Join Our WhatsApp Community After Registration
+                       </p>
+                       <p className="text-accent/80 text-xs mt-1">
+                         Link will be provided after successful registration
+                       </p>
+                     </div>
+                   </div>
+                 </motion.div>
 
               {/* Submit Button */}
               <motion.div
