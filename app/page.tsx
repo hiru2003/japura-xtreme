@@ -102,6 +102,7 @@ export default function HomePage() {
           className="relative z-10 min-h-screen"
           style={{
             backgroundImage: 'url("/main-bg.webp")',
+            backgroundColor:'black',
             backgroundSize: "cover",
             backgroundAttachment: "fixed",
             backgroundPosition: "center",
@@ -437,7 +438,7 @@ export default function HomePage() {
             </p>
             <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
               <Link href="/#">
-                <Button size="lg" className="glow-effect =text-xl px-12 py-6">
+                <Button size="lg" className="text-glow =text-xl px-12 py-6 border-1 border-amber-600">
                   Registration opens Soon!
                 </Button>
               </Link>
