@@ -244,7 +244,7 @@ export function RegistrationForm() {
       
       console.log("Registration saved with ID:", docRef.id)
 
-      setSuccess(`Registration successful! Your team "${formData.teamName}" has been registered. Registration ID: ${docRef.id}`)
+      setSuccess(`Registration successful! Your team "${formData.teamName}" has been registered.`)
       
       // Reset form
       setFormData({
@@ -622,6 +622,25 @@ export function RegistrationForm() {
                   </motion.div>
                 </motion.div>
               )}
+              {/* WhatsApp Group Caption */}
+              <motion.div
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.8, duration: 0.5 }}
+                  className="mt-6 text-center"
+                >
+                  <div className="inline-flex items-center gap-2 rounded-lg bg-blue-50 border border-blue-200 px-4 py-3">
+                    <MessageCircle className="h-5 w-5 text-blue-600" />
+                    <div className="text-sm">
+                      <p className="font-medium text-blue-800">
+                        📱 Join Our WhatsApp Community After Registration. Link   Will Provide After Successfull Registration!
+                      </p>
+                      <p className="text-blue-600 text-xs mt-1">
+                        Stay connected with fellow participants and get real-time updates
+                      </p>
+                    </div>
+                  </div>
+                </motion.div>
 
               {/* Submit Button */}
               <motion.div
@@ -645,25 +664,6 @@ export function RegistrationForm() {
                   )}
                 </Button>
 
-                {/* WhatsApp Group Caption */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.8, duration: 0.5 }}
-                  className="mt-6 text-center"
-                >
-                  <div className="inline-flex items-center gap-2 rounded-lg bg-blue-50 border border-blue-200 px-4 py-3">
-                    <MessageCircle className="h-5 w-5 text-blue-600" />
-                    <div className="text-sm">
-                      <p className="font-medium text-blue-800">
-                        📱 Join Our WhatsApp Community After Registration. Link   Will Provide After Successfull Registration!
-                      </p>
-                      <p className="text-blue-600 text-xs mt-1">
-                        Stay connected with fellow participants and get real-time updates
-                      </p>
-                    </div>
-                  </div>
-                </motion.div>
               </motion.div>
             </form>
           </CardContent>
