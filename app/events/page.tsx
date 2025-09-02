@@ -109,8 +109,10 @@ export default function EventsPage() {
 						animate={{ y: 0, opacity: 1 }}
 						transition={{ delay: 0.5, duration: 0.8 }}
 					>
-						Choose your battlefield and prove your worth in the digital realm.
-						Multiple tracks await the brave souls ready to code through the night.
+						Conquer the battlefield and prove your worth in the digital realm.
+						This is the official timeline for Upto the J'pura Xtreme 2.0 Hackathon.
+            Prepare yourself for an epic journey of innovation, collaboration, and
+            coding excellence.
 					</motion.p>
 				</section>
 
