@@ -60,8 +60,7 @@ export default function RegisterPage() {
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            Assemble your team of digital warriors and register for the ultimate coding challenge. The shadows of Gotham
-            await your innovation.
+            Assemble your team of digital warriors and register for the ultimate coding challenge. The shadows of the city awaits for the best of the heroes to rise.
           </motion.p>
         </section>
 
