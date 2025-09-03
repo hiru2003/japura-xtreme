@@ -148,8 +148,8 @@ export default function HomePage() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
-                <Link href="/#">
-                  <Button className="border-1 border-amber-500">Registration opens Soon! </Button>
+                <Link href="/register">
+                  <Button className="border-1 border-amber-500">Register Now! </Button>
                 </Link>
               </motion.div>
             </div>
@@ -198,12 +198,12 @@ export default function HomePage() {
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
-                  <Link href="/#">
+                  <Link href="/register">
                     <Button
                       size="lg"
                       className="text-glow text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto border-1 border-amber-500"
                     >
-                      REGISTRATION OPENS SOON!
+                      REGISTER NOW!
                     </Button>
                   </Link>
                 </motion.div>
