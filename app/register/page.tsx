@@ -13,25 +13,31 @@ export default function RegisterPage() {
       <div className="min-h-screen relative overflow-hidden">
         <AnimatedBackground />
 
-        {/* Navigation */}
+        {/* Navigation (matches Home/Events style with logo) */}
         <motion.nav
-          className="relative z-10 flex justify-between items-center p-6"
+          className="relative z-20 flex justify-between items-center px-4 pt-1 pb-2"
           initial={{ y: -100, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <Link href="/" className="text-2xl font-bold text-accent hover:scale-105 transition-transform">
-            J'pura Xtreme 2.0
-          </Link>
-          <div className="flex gap-6 items-center">
+          <motion.div
+            className="flex items-center"
+            whileHover={{ scale: 1.05 }}
+            transition={{ type: "spring", stiffness: 300 }}
+          >
+            <img
+              src="/j'Xtreme2.0Flyers[2].png"
+              alt="J'pura Xtreme 2.0 Logo"
+              className="h-48 w-auto object-contain"
+              style={{ maxHeight: "100px" }}
+            />
+          </motion.div>
+          <div className="flex gap-4 items-center">
             <Link href="/" className="text-foreground hover:text-accent transition-colors">
               Home
             </Link>
             <Link href="/events" className="text-foreground hover:text-accent transition-colors">
               Events
-            </Link>
-            <Link href="/leaderboard" className="text-foreground hover:text-accent transition-colors">
-              
             </Link>
           </div>
         </motion.nav>
