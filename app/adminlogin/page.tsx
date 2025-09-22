@@ -17,7 +17,7 @@ export default function AdminLoginPage() {
 
   const handleUnlock = (e: React.FormEvent) => {
     e.preventDefault()
-    if (password.trim() === "2050") {
+    if (password.trim() === "!@jpuraxtreme@2025!") {
       setAuthorized(true)
       setError("")
     } else {
