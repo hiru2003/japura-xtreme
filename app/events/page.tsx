@@ -38,8 +38,8 @@ const timeline = [
   },
   {
     title: "Registration Closing",
-    time: "September 27",
-    date: "12.00 PM",
+    time: "September 30",
+    date: "11.59 PM",
     description:
       "Once the deadline is reached, registration is officially closed. Teams are finalized, and the stage is set.",
    
