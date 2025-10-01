@@ -429,19 +429,35 @@ export default function HomePage() {
                 repeat: isReducedMotion ? 0 : Number.POSITIVE_INFINITY,
               }}
             >
-              The Night Calls
+              Night Bounty
             </motion.h2>
             <p className="text-xl mb-8 text-muted-foreground">
               Will you answer? Join the ranks of digital vigilantes and code
               your way to victory..
             </p>
-            <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
-              <Link href="/#">
-                <Button size="lg" className="text-glow =text-xl px-12 py-6 border-1 border-amber-600">
-                  Registration Closed!
-                </Button>
-              </Link>
-            </motion.div>
+            {/* Prize Pool & Certificates */
+            }
+            <div className="mb-8">
+              <h3 className="text-2xl font-semibold mb-4">Prize Pool</h3>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+                <Card className="p-4 bg-card/80 backdrop-blur-sm border-accent/30">
+                  <p className="text-lg font-bold">🥇 1st Place</p>
+                  <p className="text-accent text-xl">Rs. 15,000</p>
+                </Card>
+                <Card className="p-4 bg-card/80 backdrop-blur-sm border-accent/30">
+                  <p className="text-lg font-bold">🥈 2nd Place</p>
+                  <p className="text-accent text-xl">Rs. 12,000</p>
+                </Card>
+                <Card className="p-4 bg-card/80 backdrop-blur-sm border-accent/30">
+                  <p className="text-lg font-bold">🥉 3rd Place</p>
+                  <p className="text-accent text-xl">Rs. 10,000</p>
+                </Card>
+              </div>
+              <p className="text-muted-foreground mt-4 text-base">
+                🎖️ Certificates for all participants.
+              </p>
+            </div>
+            {/* Removed Registration Closed button per request */}
           </div>
         </motion.section>
 
