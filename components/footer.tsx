@@ -82,7 +82,7 @@ export function Footer() {
                 { name: "Home", href: "/" },
                 { name: "Events", href: "/events" },
                 { name: "Leaderboard Coming Soon", href: "/#" },
-                { name: "Register Now", href: "/register" },
+                { name: "Registration Closed", href: "/#" },
               ].map((link) => (
                 <motion.div key={link.name} whileHover={{ x: 5 }} transition={{ type: "spring", stiffness: 300 }}>
                   <Link href={link.href} className="block text-muted-foreground hover:text-accent transition-colors">
