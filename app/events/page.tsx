@@ -48,7 +48,7 @@ const timeline = [
   {
     title: "Hackathon Day",
     time: "October 04",
-    date: "5.30 AM",
+    date: "8.00 PM",
     description: "The ultimate day of the hackathon, the competition kicks off for 24 hours of intense coding, collaboration and creativity.",
     
     type: "break" as const,
